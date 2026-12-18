@@ -52,3 +52,6 @@ instance/
 
 config.local
 settings.local
+# local secrets
+.env
+.env.*
